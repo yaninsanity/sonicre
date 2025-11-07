@@ -1,0 +1,41 @@
+# Core Django
+Django==5.0.1
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.3.1
+
+# Database
+psycopg2-binary==2.9.9
+dj-database-url==2.1.0
+
+# Async & Tasks
+celery==5.3.4
+aiohttp==3.9.1
+
+# Security & Encryption
+django-fernet-fields==0.6
+cryptography==41.0.7
+
+# Admin UI
+django-jazzmin==2.6.0
+
+# Logging
+structlog==23.3.0
+
+# CORS
+django-cors-headers==4.3.1
+
+# Environment
+python-dotenv==1.0.0
+
+# Media processing
+pydub==0.25.1
+mutagen==1.47.0
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+factory-boy==3.3.0
+
+# Production
+gunicorn==21.2.0
+uvicorn==0.25.0
